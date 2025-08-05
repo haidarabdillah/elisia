@@ -1,0 +1,32 @@
+{
+  "name": "elisia-ethereum-api",
+  "version": "1.0.0",
+  "description": "Elisia backend API for Ethereum Sepolia testnet interactions",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "start": "node dist/index.js",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "elisia",
+    "ethereum",
+    "api",
+    "sepolia",
+    "blockchain"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "dependencies": {
+    "elysia": "^1.0.0",
+    "@elysiajs/cors": "^1.0.0",
+    "@elysiajs/swagger": "^1.0.0",
+    "ethers": "^6.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0",
+    "bun-types": "^1.0.0"
+  }
+}
